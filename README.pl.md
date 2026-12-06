@@ -25,7 +25,7 @@ Program powstał jako *Świetlik*.
 | Inne laptopy ASUS, w których kontroler klawiatury jest urządzeniem HID firmy ASUS z raportem `0x5A` (Zenbook i Vivobook na Snapdragonie, klawiatury ROG) | Powinien działać |
 | Laptopy ASUS ze sterownikiem ATKACPI (większość modeli x86: TUF, Vivobook, Zenbook) | Powinien działać |
 
-Żeby sprawdzić swój laptop, kliknij w menu **Mignij (test)**. Wynik razem z raportem z **Diagnostyka…** zgłoś w [Issues](https://github.com/excursor/relumine/issues).
+Żeby sprawdzić swój laptop, kliknij w menu **Mignij (test)**. Wynik razem z raportem z **Diagnostyka…** zgłoś w [Issues](https://github.com/vigilane-psa/relumine/issues).
 
 ## Instalacja
 
@@ -33,7 +33,7 @@ Przygotowujemy wersję ze **Sklepu Microsoft**. Podpisuje ją Microsoft, więc W
 
 Do tego czasu, albo jeśli wolisz wersję przenośną, użyj pliku ZIP z GitHuba:
 
-1. Pobierz `Relumine.zip` z [Releases](https://github.com/excursor/relumine/releases) i wypakuj do stałego folderu, np. `C:\Narzedzia\Relumine\`.
+1. Pobierz `Relumine.zip` z [Releases](https://github.com/vigilane-psa/relumine/releases) i wypakuj do stałego folderu, np. `C:\Narzedzia\Relumine\`.
 2. Uruchom `Relumine.exe`. Wersja z ZIP-a nie ma podpisu cyfrowego (zob. [Code signing policy](CODE_SIGNING.md)), więc Windows może pokazać „System Windows ochronił ten komputer”. Wtedy kliknij „Więcej informacji”, a potem „Uruchom mimo to”.
 3. Ikona klawisza ze światełkiem pojawi się w zasobniku obok zegara. Może być schowana pod strzałką ^, skąd możesz ją przeciągnąć na pasek. Relumine sam dopisze się do autostartu.
 

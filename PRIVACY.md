@@ -7,4 +7,4 @@ Relumine – the ZIP version from GitHub and the Microsoft Store version – doe
 - **Only local files.** Relumine keeps its settings (`relumine.ini`), a log (`relumine.log`) and the diagnostics report (`diagnostics.txt`) on your computer: in `%LOCALAPPDATA%\Relumine\` (ZIP version) or in the app's own data folder (Store version). Uninstalling the Store version removes them; for the ZIP version, delete the folder.
 - **Diagnostics stay with you.** The diagnostics report lists your laptop model, Windows version and ASUS devices. It leaves your computer only if you attach it to a GitHub issue yourself.
 
-Relumine is published by VIGILANE P.S.A. (VIGILANE prosta spółka akcyjna, KRS 0001279778). Questions: [GitHub Issues](https://github.com/excursor/relumine/issues).
+Relumine is published by VIGILANE P.S.A. (VIGILANE prosta spółka akcyjna, KRS 0001279778). Questions: [GitHub Issues](https://github.com/vigilane-psa/relumine/issues).

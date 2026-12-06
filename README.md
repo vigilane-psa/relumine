@@ -25,7 +25,7 @@ Relumine started as *Świetlik*, Polish for glow-worm.
 | Other ASUS laptops whose keyboard controller is an ASUS HID device with report `0x5A` (Zenbook and Vivobook on Snapdragon, ROG keyboards) | Should work |
 | ASUS laptops with the ATKACPI driver (most x86 TUF, Vivobook and Zenbook models) | Should work |
 
-To check your laptop, use **Blink (test)** in the tray menu. Please report the result, with the report from **Diagnostics…**, in [Issues](https://github.com/excursor/relumine/issues).
+To check your laptop, use **Blink (test)** in the tray menu. Please report the result, with the report from **Diagnostics…**, in [Issues](https://github.com/vigilane-psa/relumine/issues).
 
 ## Install
 
@@ -33,7 +33,7 @@ A **Microsoft Store** version is on its way. Microsoft signs it, so Windows won'
 
 Until then, or if you prefer a portable copy, use the ZIP from GitHub:
 
-1. Download `Relumine.zip` from [Releases](https://github.com/excursor/relumine/releases) and extract it to a permanent folder, e.g. `C:\Tools\Relumine\`.
+1. Download `Relumine.zip` from [Releases](https://github.com/vigilane-psa/relumine/releases) and extract it to a permanent folder, e.g. `C:\Tools\Relumine\`.
 2. Run `Relumine.exe`. The ZIP version isn't code-signed (see the [Code signing policy](CODE_SIGNING.md)), so Windows may show "Windows protected your PC". Click "More info", then "Run anyway".
 3. A key-cap icon with a warm light appears in the tray next to the clock. It may be hidden under the ^ arrow; you can drag it onto the taskbar. Relumine adds itself to startup.
 

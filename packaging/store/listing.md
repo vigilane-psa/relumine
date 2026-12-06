@@ -8,11 +8,11 @@ Texts for Partner Center (Relumine → Store listings). The package declares Eng
 |---|---|
 | Category | Utilities & tools |
 | Pricing | Free, all markets |
-| Website | https://github.com/excursor/relumine |
-| Support contact | https://github.com/excursor/relumine/issues |
-| Privacy policy | https://github.com/excursor/relumine/blob/main/PRIVACY.md |
+| Website | https://github.com/vigilane-psa/relumine |
+| Support contact | https://github.com/vigilane-psa/relumine/issues |
+| Privacy policy | https://github.com/vigilane-psa/relumine/blob/main/PRIVACY.md |
 | Copyright | © 2026 VIGILANE P.S.A. |
-| Additional license terms | MIT License: https://github.com/excursor/relumine/blob/main/LICENSE |
+| Additional license terms | MIT License: https://github.com/vigilane-psa/relumine/blob/main/LICENSE |
 | Store logo (1:1) | `StoreListingLogo-300.png` |
 | Minimum hardware | An ASUS laptop with a backlit keyboard |
 
@@ -42,7 +42,7 @@ Texts for Partner Center (Relumine → Store listings). The package declares Eng
 > • Brightness 1–3, pause, a blink test and a diagnostics report.
 > • Never reads what you type and makes no network connections.
 > • Runs natively on ARM64 (Snapdragon) and x64. English and Polish.
-> • Free and open source (MIT License): github.com/excursor/relumine
+> • Free and open source (MIT License): github.com/vigilane-psa/relumine
 >
 > Works on the ASUS Zenbook A14 (Snapdragon X). Other ASUS laptops whose keyboard controller is an ASUS HID device, or that have the ATKACPI driver, should work too – use Blink (test) in the tray menu to check yours.
 >
@@ -83,7 +83,7 @@ ASUS, keyboard backlight, Zenbook, Snapdragon, keyboard light, backlight after s
 > • Jasność 1–3, wstrzymanie, test mignięcia i raport diagnostyki.
 > • Nie czyta, co piszesz, i nie łączy się z internetem.
 > • Działa natywnie na ARM64 (Snapdragon) i x64. Po polsku i po angielsku.
-> • Darmowy, z otwartym kodem (licencja MIT): github.com/excursor/relumine
+> • Darmowy, z otwartym kodem (licencja MIT): github.com/vigilane-psa/relumine
 >
 > Działa na ASUS Zenbook A14 (Snapdragon X). Inne laptopy ASUS z kontrolerem klawiatury HID firmy ASUS albo ze sterownikiem ATKACPI też powinny działać – sprawdzisz to poleceniem Mignij (test) w menu ikony.
 >

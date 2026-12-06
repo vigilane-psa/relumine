@@ -8,7 +8,7 @@ namespace Relumine
 {
     internal static class Program
     {
-        public const string ProjectUrl = "https://github.com/excursor/relumine";
+        public const string ProjectUrl = "https://github.com/vigilane-psa/relumine";
 
         public static string Version => Assembly.GetExecutingAssembly().GetName().Version.ToString(3);
 

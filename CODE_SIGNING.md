@@ -5,7 +5,7 @@ Relumine is free, open-source software published by VIGILANE P.S.A. under the [M
 ## Status
 
 - **Microsoft Store version** – signed by Microsoft when the Store publishes it. Its MSIX packages are built by GitHub Actions (`.github/workflows/build.yml`, `packaging/build-msix.ps1`) from this public repository and submitted to the Store by an approver.
-- **`Relumine.zip`** from [GitHub Releases](https://github.com/excursor/relumine/releases) – **not code-signed**, so Windows SmartScreen may warn when you start `Relumine.exe`. In November 2026 the [SignPath Foundation](https://signpath.org) declined our application for free code signing because the project doesn't have enough public visibility yet. We may apply again later.
+- **`Relumine.zip`** from [GitHub Releases](https://github.com/vigilane-psa/relumine/releases) – **not code-signed**, so Windows SmartScreen may warn when you start `Relumine.exe`. In November 2026 the [SignPath Foundation](https://signpath.org) declined our application for free code signing because the project doesn't have enough public visibility yet. We may apply again later.
 
 Every published file is built by GitHub Actions from a commit of this public repository. Nothing built on a personal computer is published.
 
